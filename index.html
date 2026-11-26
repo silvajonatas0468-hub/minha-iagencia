@@ -292,6 +292,7 @@ footer a{color:#b0a8a2}
 .fases{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:32px}
 .fase{background:var(--brasa);color:var(--tinta);border:2px solid var(--brasa);border-radius:18px;padding:16px 14px 18px;display:flex;flex-direction:column;gap:8px}
 .fase.escura{background:#0b0b0c;color:#d9d4d0;border-color:#3a3836}
+.fase.larga{grid-column:1/-1}
 .fase .chip{align-self:flex-start;background:var(--tinta);color:#fff;font-family:var(--display);font-weight:700;font-size:10.5px;letter-spacing:.1em;border-radius:999px;padding:4px 10px}
 .fase.escura .chip{background:var(--brasa)}
 .fase h3{font-size:21px;font-weight:800;letter-spacing:-.01em;text-transform:uppercase;line-height:1}
@@ -388,8 +389,9 @@ footer a{color:#b0a8a2}
     <div class="fases" aria-label="O que o agente resolve">
       <div class="fase"><span class="chip">ETAPA 01</span><h3>Escutar</h3><p>Lê as notícias do seu nicho e o que está subindo nos perfis que você acompanha.</p></div>
       <div class="fase"><span class="chip">ETAPA 02</span><h3>Escolher</h3><p>Descarta o barulho. Fica o assunto com dado e com ligação com a sua tese.</p></div>
-      <div class="fase"><span class="chip">ETAPA 03</span><h3>Escrever</h3><p>Roteiro, Reel ou carrossel e legenda, na sua estrutura e na sua voz.</p></div>
-      <div class="fase escura"><span class="chip">ETAPA 04</span><h3>Entregar</h3><p>Tudo na fila para você aprovar, ou agendado nos seus horários.</p></div>
+      <div class="fase"><span class="chip">ETAPA 03</span><h3>Escrever</h3><p>Roteiro e legenda na sua estrutura e na sua voz.</p></div>
+      <div class="fase"><span class="chip">ETAPA 04</span><h3>Fazer</h3><p>Monta o Reel em vídeo, o carrossel e a capa, na sua identidade.</p></div>
+      <div class="fase escura larga"><span class="chip">ETAPA 05</span><h3>Publicar</h3><p>Na fila para você aprovar, ou postado sozinho nos seus horários.</p></div>
     </div>
   </div>
 </section>
@@ -400,7 +402,7 @@ footer a{color:#b0a8a2}
 <section class="band dark" id="como-funciona">
   <div class="col">
     <span class="label">Como funciona</span>
-    <h2>Quatro etapas. <span class="hl">Uma rotina</span> que roda sozinha.</h2>
+    <h2>Cinco etapas. <span class="hl">Uma rotina</span> que roda sozinha.</h2>
     <p class="soft">Você configura uma vez. Depois, uma tarefa agendada no Claude dispara todo dia, no horário que você escolher.</p>
     <ol class="timeline">
       <li>
@@ -447,8 +449,22 @@ footer a{color:#b0a8a2}
       </li>
       <li>
         <span class="step">Etapa 04</span>
-        <h3>Entregar</h3>
-        <p>Deixa tudo na fila para você aprovar ou agenda direto nos seus horários. No começo, sempre com a sua revisão.</p>
+        <h3>Fazer</h3>
+        <p>Transforma o roteiro em conteúdo pronto: Reel em vídeo com legenda animada, carrossel e capa, na sua identidade. Depois, confere cada quadro antes de te mostrar.</p>
+        <span class="when">no seu computador</span>
+        <div class="shot" aria-label="Exemplo dos arquivos prontos">
+          <div class="bar"><i></i><i></i><i></i><span>fila/A-APROVAR/ceo-ao-vivo</span><em>3 arquivos</em></div>
+          <ul class="rows">
+            <li><span class="src tt">MP4</span><div><b>reel.mp4</b><small>1080×1920 · legenda palavra por palavra</small></div><span class="metric">0:31</span></li>
+            <li><span class="src ig">PNG</span><div><b>carrossel · 7 slides</b><small>1080×1350 · nas suas cores</small></div><span class="metric">ok</span></li>
+            <li><span class="src nw">TXT</span><div><b>LEGENDA.txt</b><small>texto de capa + legenda na sua voz</small></div><span class="metric">ok</span></li>
+          </ul>
+        </div>
+      </li>
+      <li>
+        <span class="step">Etapa 05</span>
+        <h3>Publicar</h3>
+        <p>Deixa tudo na fila para você aprovar ou posta direto nos seus horários. No começo, sempre com a sua revisão.</p>
         <span class="when">revisão ou automático</span>
         <div class="shot" aria-label="Exemplo do calendário de publicação">
           <div class="bar"><i></i><i></i><i></i><span>calendário · semana</span></div>
@@ -510,7 +526,7 @@ footer a{color:#b0a8a2}
             <div class="field"><small>Nome</small><div>Rotina diária da IAgência</div></div>
             <div class="field"><small>Horário</small><div class="mono">05:00 · todos os dias</div></div>
             <div class="days"><span>S</span><span>T</span><span>Q</span><span>Q</span><span>S</span><span>S</span><span>D</span></div>
-            <div class="field"><small>O que ela faz</small><div class="mono">radar → filtro → roteiros → Reels → fila de aprovação</div></div>
+            <div class="field"><small>O que ela faz</small><div class="mono">escutar → escolher → escrever → fazer → publicar</div></div>
             <div class="toggle">Modo revisão (você aprova antes)<i aria-hidden="true"></i></div>
           </div>
         </div>
