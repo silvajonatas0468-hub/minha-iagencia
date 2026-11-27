@@ -479,6 +479,10 @@ footer a{color:#b0a8a2}
       </li>
     </ol>
     <span class="caption">Telas ilustrativas · exemplos de assunto e de números</span>
+    <a class="cta" href="https://pay.hub.la/dJmPebxkkzhau9V0CrV0" style="margin-top:36px">Quero minha IAgência · R$ 47
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <p class="cta-note">Pagamento único · acesso imediato · garantia de 7 dias</p>
   </div>
 </section>
 
@@ -546,6 +550,10 @@ footer a{color:#b0a8a2}
       </div>
     </div>
     <span class="caption">Telas ilustrativas · exemplos de conversa com o agente</span>
+    <a class="cta" href="https://pay.hub.la/dJmPebxkkzhau9V0CrV0" style="margin-top:36px">Quero minha IAgência · R$ 47
+      <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg></span>
+    </a>
+    <p class="cta-note">Pagamento único · acesso imediato · garantia de 7 dias</p>
   </div>
 </section>
 
@@ -730,7 +738,7 @@ footer a{color:#b0a8a2}
   document.querySelectorAll('.band h2').forEach(function(h){quebra(h);h.classList.add('split');alvos.push(h);});
   add('.band .label');add('.band .col > p.soft');add('.statements li');add('.fases .fase');add('.timeline > li');add('.shot');add('.inside > div > :not(.shot)');
   add('.beats');add('.reel-wrap');add('.quote');add('.cards .card');add('.fit > div');add('.reqs li');add('.about-mark');add('.stat div');
-  add('.faq details');add('.final .logo');add('.final .cta');add('.final .cta-note');add('.caption');
+  add('.faq details');add('.final .logo');add('.final .cta');add('.caption + .cta');add('.final .cta-note');add('.caption');
   // o que já está na tela aparece sem animação
   var depois=[];
   alvos.forEach(function(el){if(el.getBoundingClientRect().top<H*.88&&!el.closest('.hero')){el.classList.add('agora','in');}else depois.push(el);});
